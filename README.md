@@ -38,7 +38,8 @@ alfa-dev-studio/
 ├── js/
 │   └── main.js
 ├── assets/
-│   └── images/
+│   ├── images/
+│   └── icons/
 └── README.md
 ```
 
@@ -51,9 +52,9 @@ alfa-dev-studio/
 
 ### V1.1.0 — Quality, discoverability and contact
 - [ ] Improve SEO metadata and social sharing previews
-- [ ] Create and add a custom favicon and app icons
+- [x] Create and add a custom favicon and app icons
 - [ ] Add genuine project screenshots and optimized image assets
-- [ ] Build a contact form backed by a real submission service
+- [ ] Add social contact links (WhatsApp, Instagram, Facebook, Telegram and Viber)
 - [ ] Run performance, responsive-layout and accessibility audits
 - [ ] Verify GitHub Pages deployment and production behavior
 
