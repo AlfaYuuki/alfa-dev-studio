@@ -1,0 +1,18 @@
+{
+  "name": "ALFA DEV STUDIO",
+  "short_name": "ALFA DEV",
+  "description": "Building digital experiences through code.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080d19",
+  "theme_color": "#080d19",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
