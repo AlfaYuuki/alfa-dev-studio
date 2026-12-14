@@ -1390,7 +1390,56 @@ img {
 
 
 /* =========================================================
-   14. ANIMATIONS
+   14. CREDITS
+   ========================================================= */
+
+.credits-section {
+    padding-top: 70px;
+    padding-bottom: 90px;
+}
+
+.credits-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.credit-card {
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--bg-secondary);
+}
+
+.credit-number {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: var(--accent);
+    font-family: var(--font-heading);
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.credit-card h3 {
+    margin-bottom: 10px;
+    font-family: var(--font-heading);
+    font-size: 17px;
+}
+
+.credit-card p {
+    margin-bottom: 14px;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.credit-card .text-link {
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   15. ANIMATIONS
    ========================================================= */
 
 @keyframes card-float {
@@ -1415,7 +1464,7 @@ img {
 
 
 /* =========================================================
-   15. TABLET RESPONSIVENESS
+   16. TABLET RESPONSIVENESS
    ========================================================= */
 
 @media (max-width: 1000px) {
@@ -1685,6 +1734,10 @@ img {
         grid-template-columns: 1fr;
     }
 
+    .credits-grid {
+        grid-template-columns: 1fr;
+    }
+
     .service-card {
         min-height: 215px;
     }
@@ -1707,7 +1760,7 @@ img {
 
 
 /* =========================================================
-   18. REDUCED MOTION ACCESSIBILITY
+   19. REDUCED MOTION ACCESSIBILITY
    ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
