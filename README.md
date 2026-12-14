@@ -6,7 +6,7 @@ ALFA DEV STUDIO is a personal developer portfolio showcasing software experiment
 
 ## Live Website
 
-[https://alfayuuki.github.io/alfa-dev-studio/](https://alfayuuki.github.io/alfa-dev-studio/)
+Check the repository's **About** section for the published deployment URL.
 
 ## Projects
 
