@@ -1020,6 +1020,43 @@ img {
     background: #8f244e;
 }
 
+.project-kitsune3d {
+    background: linear-gradient(135deg, #172b3b, #244b59 55%, #101b2b);
+}
+
+.project-kitsune3d::before {
+    background: #55c6d4;
+}
+
+.project-kitsune3d::after {
+    background: #637bff;
+}
+
+.project-funzone {
+    background: linear-gradient(135deg, #302047, #59356d 55%, #171629);
+}
+
+.project-funzone::before {
+    background: #d77cff;
+}
+
+.project-funzone::after {
+    background: #ff9d72;
+}
+
+.project-zero {
+    background: linear-gradient(135deg, #1d253b, #303c62 55%, #101321);
+}
+
+.project-zero::before {
+    background: #8d9dff;
+}
+
+.project-zero::after {
+    background: #45d6c1;
+}
+
+
 .project-number {
     position: absolute;
     top: 20px;
@@ -1081,16 +1118,38 @@ img {
 }
 
 .project-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     padding: 5px 9px;
-
     border: 1px solid rgba(54, 211, 153, 0.2);
     border-radius: 50px;
-
     background: rgba(54, 211, 153, 0.07);
-
     color: var(--success);
     font-size: 9px;
     font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.project-status.status-on-hold {
+    border-color: rgba(255, 190, 92, 0.24);
+    background: rgba(255, 190, 92, 0.08);
+    color: #ffc46b;
+}
+
+.project-status.status-discontinued,
+.project-status.status-not-continuing {
+    border-color: rgba(160, 170, 190, 0.24);
+    background: rgba(160, 170, 190, 0.08);
+    color: #b7c0d0;
+}
+
+.project-status.status-in-progress {
+    border-color: rgba(54, 211, 153, 0.24);
+    background: rgba(54, 211, 153, 0.08);
+    color: var(--success);
 }
 
 .project-info h3 {
