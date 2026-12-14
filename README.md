@@ -32,6 +32,8 @@ Project statuses describe the current plans and may change over time.
 
 ```text
 alfa-dev-studio/
+├── optimize_images.py
+├── image-optimization-report.csv
 ├── index.html
 ├── css/
 │   └── style.css
@@ -56,7 +58,7 @@ alfa-dev-studio/
 - [ ] Improve SEO metadata and social sharing previews
 - [x] Create and add a custom favicon and app icons
 - [x] Add genuine screenshots to the four projects with available captures
-- [ ] Optimize screenshot files for production delivery
+- [x] Optimize screenshot files for production delivery
 - [ ] Add social contact links (WhatsApp, Instagram, Facebook, Telegram and Viber)
 - [ ] Run performance, responsive-layout and accessibility audits
 - [ ] Verify GitHub Pages deployment and production behavior
