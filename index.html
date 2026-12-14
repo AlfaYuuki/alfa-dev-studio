@@ -1,0 +1,557 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080d19">
+    <meta name="description" content="ALFA DEV STUDIO — Building digital experiences through code. Explore software development, web applications and creative projects by Alfa Yuuki.">
+
+    <meta property="og:title" content="ALFA DEV STUDIO | Developer Portfolio">
+    <meta property="og:description" content="Building digital experiences through code.">
+    <meta property="og:type" content="website">
+
+    <title>ALFA DEV STUDIO | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="background-effects" aria-hidden="true">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="#home" class="logo">
+                <span class="logo-symbol">&lt;/&gt;</span>
+                <span>ALFA<span class="accent">DEV</span></span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-links"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link nav-contact">Contact Me</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <div class="availability">
+                        <span class="status-dot"></span>
+                        SOFTWARE DEVELOPMENT & CREATIVE TECHNOLOGY
+                    </div>
+
+                    <p class="hero-greeting">Hello, I'm Alfa Yuuki.</p>
+
+                    <h1>
+                        Building
+                        <span class="gradient-text">Digital</span>
+                        Experiences
+                        <br>
+                        Through Code<span class="accent">.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        I explore software development, build web applications
+                        and turn creative ideas into functional digital
+                        experiences.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="button button-primary">
+                            Explore My Work
+                            <span aria-hidden="true">↗</span>
+                        </a>
+
+                        <a href="#contact" class="button button-secondary">
+                            Get In Touch
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a
+                            href="https://github.com/AlfaYuuki"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            GitHub ↗
+                        </a>
+                        <span class="social-divider">/</span>
+                        <span>Software Development</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Decorative Code Card -->
+                <div class="hero-visual" aria-label="Decorative code illustration">
+
+                    <div class="code-card">
+
+                        <div class="code-card-header">
+                            <div class="window-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <span class="file-name">developer.js</span>
+                        </div>
+
+                        <div class="code-content">
+<pre><code><span class="code-purple">const</span> developer = {
+  name: <span class="code-green">"Alfa Yuuki"</span>,
+
+  studio: <span class="code-green">"ALFA DEV"</span>,
+
+  interests: [
+    <span class="code-green">"Web Development"</span>,
+    <span class="code-green">"JavaScript"</span>,
+    <span class="code-green">"Creative Coding"</span>
+  ],
+
+  mindset: <span class="code-green">"Keep Building"</span>,
+
+  <span class="code-blue">create</span>() {
+    <span class="code-purple">return</span> <span class="code-green">"Something Amazing."</span>;
+  }
+};
+
+<span class="code-purple">export default</span> developer;</code></pre>
+                        </div>
+
+                        <div class="code-card-footer">
+                            <span class="status-dot"></span>
+                            Always learning. Always building.
+                        </div>
+
+                    </div>
+
+                    <div class="floating-badge badge-top">
+                        <span>✦</span> Creative Developer
+                    </div>
+
+                    <div class="floating-badge badge-bottom">
+                        <span class="accent">01</span> Turning ideas into code
+                    </div>
+
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <span aria-hidden="true">↓</span>
+            </a>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">01 / ABOUT ME</span>
+                    <h2>Behind the <span class="gradient-text">Code.</span></h2>
+                    <p>Curiosity drives creation. Code makes it possible.</p>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-main">
+                        <h3>I'm a developer who loves building things.</h3>
+
+                        <p>
+                            I'm Alfa Yuuki, a student and aspiring software
+                            developer interested in creating useful,
+                            interactive and visually engaging applications.
+                        </p>
+
+                        <p>
+                            From browser-based games to software simulations,
+                            I enjoy exploring how technology works and
+                            transforming ideas into real projects.
+                        </p>
+
+                        <p>
+                            ALFA DEV STUDIO is my personal development space
+                            where I build, experiment, learn and showcase
+                            my work.
+                        </p>
+
+                        <a href="#projects" class="text-link">
+                            Discover my projects <span>→</span>
+                        </a>
+                    </div>
+
+                    <div class="about-highlight">
+
+                        <div class="highlight-icon">&lt;/&gt;</div>
+
+                        <h3>Build. Learn. Improve.</h3>
+
+                        <p>
+                            Every project is an opportunity to understand
+                            something new and create something better.
+                        </p>
+
+                        <div class="highlight-line"></div>
+
+                        <span class="highlight-caption">
+                            THE ALFA DEV MINDSET
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Skills Section -->
+        <section class="section skills-section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">02 / TECHNOLOGIES</span>
+                    <h2>My Development <span class="gradient-text">Toolkit.</span></h2>
+                    <p>Technologies I work with and continue exploring.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card">
+                        <div class="skill-icon">🌐</div>
+                        <h3>HTML5</h3>
+                        <p>Semantic web structure</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">🎨</div>
+                        <h3>CSS3</h3>
+                        <p>Responsive visual design</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">⚡</div>
+                        <h3>JavaScript</h3>
+                        <p>Interactive applications</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">🐙</div>
+                        <h3>Git & GitHub</h3>
+                        <p>Version control</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">🧩</div>
+                        <h3>Web Development</h3>
+                        <p>Frontend development</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">🛠️</div>
+                        <h3>Software Projects</h3>
+                        <p>Building practical applications</p>
+                    </article>
+
+                </div>
+
+                <p class="skills-note">
+                    This list represents my current development toolkit,
+                    not a claim of professional mastery.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects Section -->
+        <section class="section projects-section" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">03 / SELECTED WORK</span>
+                    <h2>Projects I've <span class="gradient-text">Built.</span></h2>
+                    <p>A look at my software development experiments.</p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- F1 Race -->
+                    <article class="project-card">
+
+                        <div class="project-visual project-f1">
+                            <span class="project-number">PROJECT 01</span>
+                            <div class="project-art">
+                                <span>F1</span>
+                                <span class="project-art-subtitle">
+                                    THE RACE
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+
+                            <div class="project-meta">
+                                <span class="project-category">GAME DEVELOPMENT</span>
+                                <span class="project-status">In Development</span>
+                            </div>
+
+                            <h3>The F1 Race</h3>
+
+                            <p>
+                                A browser-based racing game project focused
+                                on vehicle simulation, AI opponents, race
+                                systems and immersive gameplay.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>JavaScript</span>
+                                <span>Game Development</span>
+                                <span>Simulation</span>
+                            </div>
+
+                            <a
+                                href="https://github.com/AlfaYuuki/F1-Race"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link"
+                            >
+                                View on GitHub <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Blood Lab -->
+                    <article class="project-card">
+
+                        <div class="project-visual project-blood">
+                            <span class="project-number">PROJECT 02</span>
+                            <div class="project-art">
+                                <span>BL</span>
+                                <span class="project-art-subtitle">
+                                    BLOOD LAB
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+
+                            <div class="project-meta">
+                                <span class="project-category">SOFTWARE SIMULATION</span>
+                                <span class="project-status">In Development</span>
+                            </div>
+
+                            <h3>Blood-Lab</h3>
+
+                            <p>
+                                An educational simulation project exploring
+                                blood flow, biological processes and
+                                interactive visual representations.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>JavaScript</span>
+                                <span>Simulation</span>
+                                <span>Visualization</span>
+                            </div>
+
+                            <a
+                                href="https://github.com/AlfaYuuki/Blood-Lab"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link"
+                            >
+                                View on GitHub <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="projects-footer">
+                    <a
+                        href="https://github.com/AlfaYuuki"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="button button-secondary"
+                    >
+                        Explore GitHub <span>↗</span>
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Services Section -->
+        <section class="section services-section" id="services">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">04 / WHAT I CAN OFFER</span>
+                    <h2>Development <span class="gradient-text">Services.</span></h2>
+                    <p>Practical digital solutions for different needs.</p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card">
+                        <span class="service-number">01</span>
+                        <div class="service-icon">⌘</div>
+                        <h3>Website Development</h3>
+                        <p>
+                            Responsive websites designed to present
+                            businesses, services and personal brands.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="service-number">02</span>
+                        <div class="service-icon">⚡</div>
+                        <h3>Frontend Development</h3>
+                        <p>
+                            Interactive web interfaces with clean layouts
+                            and functional user experiences.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="service-number">03</span>
+                        <div class="service-icon">🛠️</div>
+                        <h3>Website Improvements</h3>
+                        <p>
+                            Small fixes, layout improvements and
+                            responsive design adjustments.
+                        </p>
+                    </article>
+
+                </div>
+
+                <p class="skills-note">
+                    Services are offered according to project scope,
+                    current capabilities and availability.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+
+            <div class="container">
+
+                <div class="contact-box">
+
+                    <span class="section-label">05 / GET IN TOUCH</span>
+
+                    <h2>
+                        Have an idea?
+                        <span class="gradient-text">Let's build it.</span>
+                    </h2>
+
+                    <p>
+                        Have a website idea, a development project or
+                        simply want to connect? Visit my GitHub profile
+                        to explore my work and get in touch.
+                    </p>
+
+                    <a
+                        href="https://github.com/AlfaYuuki"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="button button-primary"
+                    >
+                        Connect on GitHub <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">
+                <span class="logo-symbol">&lt;/&gt;</span>
+                <span>ALFA<span class="accent">DEV</span></span>
+            </a>
+
+            <p>
+                Building digital experiences through code.
+            </p>
+
+            <span class="copyright">
+                © <span id="current-year">2026</span>
+                ALFA DEV STUDIO. All rights reserved.
+            </span>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
